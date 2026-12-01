@@ -165,3 +165,23 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; padding
   .topbar .brand { font-size: 15px; gap: 6px; white-space: nowrap; }
   .contact-button { white-space: nowrap; font-size: 11px; padding: 8px; }
 }
+
+/* A wide editorial feature separates the community project from the Java grid. */
+.feature { margin-top: 25px; display: grid; grid-template-columns: minmax(155px,.7fr) minmax(0,1.3fr); border: 1px solid #495845; border-radius: 9px; overflow: hidden; background: #1c241d; }
+.feature-art { min-height: 200px; background: #223e32 url("assets/resilience-contours.png") center / cover; }
+.feature-copy { padding: clamp(20px,3vw,34px); }
+.feature-copy .date { color: #c1d4af; line-height: 1.5; }
+.feature h3 { font: 400 clamp(32px,3.2vw,48px)/1.03 Georgia,serif; letter-spacing: -.045em; margin: 12px 0; }
+.feature-copy > p:not(.date) { font-size: 15px; color: #d1daca; }
+.feature details { margin-block: 12px; }
+.hero { position: relative; }
+.hardware { background-image: radial-gradient(ellipse at 52% 57%,#b1ed5622,transparent 68%),radial-gradient(#53644a 0.8px, transparent 1px); }
+.terminal { box-shadow: 0 14px 45px #0003; }
+.card:focus-within, .card:hover { border-color: #65765d; }
+.award { margin-top: 14px; padding-left: 12px; border-left: 2px solid var(--lime); }
+.award strong { color: var(--white); }
+.timeline article > p + p:not(.org) { margin-top: 8px; }
+@media (max-width: 600px) {
+  .feature { grid-template-columns: minmax(0,1fr); }
+  .feature-art { min-height: 115px; background-position: center 40%; }
+}
